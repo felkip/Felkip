@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Meu Top 4</title>
+  <desc id="d">Janela de vidro no estilo Windows 7 com quatro cards de projetos: Netlook_Projeto (CSS), CS_start (Python), Eat_Easy (TypeScript) e Album_DragonBall (CSS).</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: sweep 9s ease-in-out 1.5s infinite; }
+    }
+    @keyframes sweep {
+      0%   { transform: translateX(0); }
+      16%  { transform: translateX(760px); }
+      100% { transform: translateX(760px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E6FB8"/>
+      <stop offset="0.55" stop-color="#2FB6C8"/>
+      <stop offset="1" stop-color="#8ADBA8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#CFE9FF" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#BFDDF5" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#9CC4E6" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="closeRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2A9A1"/>
+      <stop offset="0.5" stop-color="#D9473B"/>
+      <stop offset="1" stop-color="#B02218"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4F0FB"/>
+    </linearGradient>
+    <linearGradient id="orb1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FC3FF"/><stop offset="1" stop-color="#1A5FC0"/></linearGradient>
+    <linearGradient id="orb2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EE3EE"/><stop offset="1" stop-color="#0E8FA0"/></linearGradient>
+    <linearGradient id="orb3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9BE9A8"/><stop offset="1" stop-color="#238A44"/></linearGradient>
+    <linearGradient id="orb4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3B8FF"/><stop offset="1" stop-color="#2D4FBF"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="16" y="14" width="608" height="272" rx="10"/></clipPath>
+  </defs>
+
+  <!-- papel de parede com brilhos suaves -->
+  <rect width="640" height="300" rx="12" fill="url(#wall)"/>
+  <circle cx="90" cy="270" r="140" fill="url(#glow)"/>
+  <circle cx="570" cy="30" r="120" fill="url(#glow)"/>
+
+  <!-- janela de vidro -->
+  <rect x="15" y="13" width="610" height="274" rx="11" fill="none" stroke="#0B2A4A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="16" y="14" width="608" height="272" rx="10" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.5"/>
+  <path d="M16,14 L340,14 L180,286 L16,286 Z" fill="#FFFFFF" fill-opacity="0.14" clip-path="url(#win)"/>
+
+  <!-- título -->
+  <circle cx="36" cy="36" r="7" fill="#2F8FE8" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="52" y="43" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="19" fill="#0A2540" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" paint-order="stroke">Meu Top 4</text>
+
+  <!-- botões da janela -->
+  <g stroke="#0B2A4A" stroke-opacity="0.5" stroke-width="1">
+    <rect x="510" y="16" width="28" height="20" rx="4" fill="url(#cap)"/>
+    <rect x="538" y="16" width="28" height="20" rx="4" fill="url(#cap)"/>
+    <rect x="566" y="16" width="48" height="20" rx="4" fill="url(#closeRed)"/>
+  </g>
+  <rect x="518" y="27" width="12" height="3" fill="#0A2540" fill-opacity="0.8"/>
+  <rect x="546" y="22" width="12" height="9" fill="none" stroke="#0A2540" stroke-opacity="0.8" stroke-width="2"/>
+  <line x1="584" y1="21" x2="596" y2="31" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="596" y1="21" x2="584" y2="31" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- área de conteúdo -->
+  <rect x="30" y="56" width="580" height="216" rx="4" fill="#F4F9FF" stroke="#8FB0D0"/>
+
+  <!-- card 1 -->
+  <rect x="43" y="68" width="128" height="192" rx="8" fill="url(#card)" stroke="#B5CDE6"/>
+  <ellipse cx="107" cy="172" rx="26" ry="4.5" fill="#000000" fill-opacity="0.12"/>
+  <circle cx="107" cy="128" r="36" fill="url(#orb1)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="107" cy="112" rx="26" ry="15" fill="url(#shine)"/>
+  <text x="107" y="144" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#000000" fill-opacity="0.25">N</text>
+  <text x="107" y="142" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#FFFFFF">N</text>
+  <text x="107" y="204" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#1B3F6B">Netlook_Projeto</text>
+  <rect x="77" y="214" width="60" height="24" rx="12" fill="#E4F0FB" stroke="#B5CDE6"/>
+  <text x="107" y="231" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" fill="#2F6FB5">CSS</text>
+
+  <!-- card 2 -->
+  <rect x="185" y="68" width="128" height="192" rx="8" fill="url(#card)" stroke="#B5CDE6"/>
+  <ellipse cx="249" cy="172" rx="26" ry="4.5" fill="#000000" fill-opacity="0.12"/>
+  <circle cx="249" cy="128" r="36" fill="url(#orb2)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="249" cy="112" rx="26" ry="15" fill="url(#shine)"/>
+  <text x="249" y="144" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#000000" fill-opacity="0.25">C</text>
+  <text x="249" y="142" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#FFFFFF">C</text>
+  <text x="249" y="204" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#1B3F6B">CS_start</text>
+  <rect x="211" y="214" width="76" height="24" rx="12" fill="#E4F0FB" stroke="#B5CDE6"/>
+  <text x="249" y="231" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" fill="#2F6FB5">Python</text>
+
+  <!-- card 3 -->
+  <rect x="327" y="68" width="128" height="192" rx="8" fill="url(#card)" stroke="#B5CDE6"/>
+  <ellipse cx="391" cy="172" rx="26" ry="4.5" fill="#000000" fill-opacity="0.12"/>
+  <circle cx="391" cy="128" r="36" fill="url(#orb3)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="391" cy="112" rx="26" ry="15" fill="url(#shine)"/>
+  <text x="391" y="144" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#000000" fill-opacity="0.25">E</text>
+  <text x="391" y="142" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#FFFFFF">E</text>
+  <text x="391" y="204" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#1B3F6B">Eat_Easy</text>
+  <rect x="339" y="214" width="104" height="24" rx="12" fill="#E4F0FB" stroke="#B5CDE6"/>
+  <text x="391" y="231" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" fill="#2F6FB5">TypeScript</text>
+
+  <!-- card 4 -->
+  <rect x="469" y="68" width="128" height="192" rx="8" fill="url(#card)" stroke="#B5CDE6"/>
+  <ellipse cx="533" cy="172" rx="26" ry="4.5" fill="#000000" fill-opacity="0.12"/>
+  <circle cx="533" cy="128" r="36" fill="url(#orb4)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="533" cy="112" rx="26" ry="15" fill="url(#shine)"/>
+  <text x="533" y="144" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#000000" fill-opacity="0.25">A</text>
+  <text x="533" y="142" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="38" font-weight="bold" fill="#FFFFFF">A</text>
+  <text x="533" y="204" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#1B3F6B" textLength="120" lengthAdjust="spacingAndGlyphs">Album_DragonBall</text>
+  <rect x="503" y="214" width="60" height="24" rx="12" fill="#E4F0FB" stroke="#B5CDE6"/>
+  <text x="533" y="231" text-anchor="middle" font-family="Segoe UI, Tahoma, Verdana, sans-serif" font-size="14" fill="#2F6FB5">CSS</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YmM2NzRhOC1mN2Q1LTRkZmQtYWZiYS1lMzY2MjhkNzY5ZDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCtGJB+bSgjAAdUd26tJARQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZWZmOGU0ZS1mNTdkLTQwN2ItYTQ1YS05YzYzNmZmY2RlYmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMpTmAjnbXuT3YEW2N9SaxQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLwEFshaKL68xWFa4D875cgdOAPxjLBsvEPtLR3NgY6mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLn1ibs9Pnre8bM4NwseztAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEPC7FkiXzcbz4fVFyPj9R+fgrcPXENvqVnbp36jOpB5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSLaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjViYzY3NGE4LWY3ZDUtNGRmZC1hZmJhLWUzNjYyOGQ3NjlkMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjZlNWI0OWEzLTQxMWYtNGU3Yy1hNDBlLWUwNDVjMmY1ZThlNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAvAQWyFoovrzFYVrgPzvlyB04A/GMsGy8Q+0tHc2BjqaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyhRYZtH3S3+5XLUC6UDIjs9jz9h5zLGdJyE1MIryCz2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4kH1TGi/fcp66IN4qTQdEDlEOjS3hsb6UoffuYYW1/90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEEIpZFdGCgiZx2dBW7K4KR9gUf3sC91R97WQNtaLL9JKShrgdQopXbPJmrTMMuPj1UkNJOADDgGGya2vf9545w=</c2pa:manifest></metadata>
+  <!-- brilho que passa pelo vidro de tempos em tempos -->
+  <g clip-path="url(#win)">
+    <path class="sweep" d="M-70,14 L10,14 L-30,286 L-110,286 Z" fill="url(#sweepG)"/>
+  </g>
+</svg>
