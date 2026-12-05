@@ -2,7 +2,7 @@
   <img src="assets/janela-xp.svg" alt="Janela estilo Windows XP com o perfil de Luís Felipe: online, estudante de computação, revisando e melhorando" width="640">
 </p>
 
-Fala! Eu sou o Luís Felipe, estudante de computação. Curto criar projeto do zero, principalmente quando dá pra juntar programação com design. Aqui embaixo ficam os projetos que eu mais gosto e as tecnologias que eu uso.
+Fala, galera ! Eu sou o Luís Felipe, estudante de computação. Curto criar projeto do zero, principalmente quando dá pra juntar programação com design. Aqui embaixo ficam os projetos que eu mais gosto e as tecnologias que eu uso.
 
 ## Meu Top 4
 
